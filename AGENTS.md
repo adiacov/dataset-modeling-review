@@ -10,8 +10,9 @@ Use project files as durable memory instead of relying on chat history.
 
 At the start of meaningful work, read these files if present:
 
-1. `STATE.md`
-2. `BRAINSTORM.md`
+1. `WORKFLOWS.md`
+2. `STATE.md`
+3. `BRAINSTORM.md`
 
 When meaningful work finishes:
 
@@ -31,9 +32,10 @@ This project implements `dataset-modeling-review`.
 
 Before implementation, read:
 
-1. `BRIEF.md`
-2. `STATE.md`
-3. `ENGINEERING.md` if present
+1. `WORKFLOWS.md`
+2. `BRIEF.md`
+3. `STATE.md`
+4. `ENGINEERING.md` if present
 
 Treat `BRIEF.md` as the product/context source of truth.
 
