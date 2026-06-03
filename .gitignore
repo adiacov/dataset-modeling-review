@@ -15,6 +15,11 @@ PRIVATE.md
 secrets/
 *.pem
 *.key
+# Pi project config: track checkpoint settings, ignore other local Pi files
+.pi/*
+!.pi/
+!.pi/checkpoint.json
+
 # Raw pi checkpoint files
 sessions/pending/*.md
 sessions/archive/*.md
