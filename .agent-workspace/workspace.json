@@ -9,9 +9,8 @@
       "template": "default/.gitignore"
     },
     "AGENTS.md": {
-      "agent": "pi",
       "kind": "adapter",
-      "template": "adapters/pi/AGENTS.md"
+      "template": "adapters/AGENTS.md"
     },
     "ENGINEERING.md": {
       "kind": "profile",
