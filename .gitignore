@@ -23,3 +23,6 @@ secrets/
 # Raw pi checkpoint files
 sessions/pending/*.md
 sessions/archive/*.md
+.agent-workspace/baseline/
+*.bak
+*.merge
